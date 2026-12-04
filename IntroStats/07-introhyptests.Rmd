@@ -26,7 +26,7 @@ This chapter's outcomes correspond to course outcomes (6) apply statistical infe
 
 This section is framed in terms of questions about a population mean $\mu$, but the same logic applies to $p$ (and other population parameters). 
 
-One of our goals with statistical inference is to make decisions or judgements about the value of a parameter. A confidence interval is a good starting point, but we might also want to ask questions like
+One of our goals with statistical inference is to make decisions or judgments about the value of a parameter. A confidence interval is a good starting point, but we might also want to ask questions like
 
 - Do cans of soda actually contain 12 oz?
 - Is Medicine A better than Medicine B?
