@@ -11,13 +11,14 @@ author_profile: true
 
 - <a href="https://perrystats.github.io/teaching/stat1/">STAT 1 Introduction to Statistics</a>
 - STAT 10A Introductory Statistics with Developmental Math
-- STAT 50 Probability and Statistics
+- <a href="https://github.com/perrystats/stat50">STAT 50 Probability and Statistics</a>
 - STAT 115A Introduction to Probability Theory
 - STAT 115B Introduction to Mathematical Statistics
 - <a href="https://perrystats.github.io/teaching/stat128/">STAT 128 Statistical Computing</a>
 - <a href="https://perrystats.github.io/teaching/stat140a/">STAT 140A Linear Models</a>
 - <a href="https://perrystats.github.io/teaching/stat140b/">STAT 140B Statistical Learning</a>
 - STAT 191 Service Learning in Statistics
+- STAT 192 Statistics Capstone
 - STAT 199 Undergraduate Independent Study
 - STAT 299 Graduate Independent Study
 - MATH 26A Calculus I for the Social and Life Sciences
